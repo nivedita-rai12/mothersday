@@ -1,0 +1,123 @@
+ *{
+    margin: 20px auto;
+ }
+ body {
+    background-color: lightpink;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+
+    margin: 0;
+
+    text-align: center;
+}
+    h1{
+        color: red;
+        border: black;
+        font-size: 60px;
+        font-family: Arial, sans-serif;
+    }
+    h2{
+        color:blue;
+        font-size: 30px;
+        font-family: cursive;
+    }
+    .heart {
+    font-size: 100px;
+    cursor: pointer;
+    transition: transform 0.3s;
+    
+}
+/* .heart:hover {
+    transform: scale(1.2);
+} */
+#message {
+    display: none;
+    color: darkred;
+    font-size: 24px;
+    width: 60%;
+    margin: 20px auto;
+}
+#messages {
+    display: none;
+    color: darkred;
+    font-size: 24px;
+    width: 60%;
+    margin: 20px auto;
+}
+#messages img{
+    width: 300px;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.gallery img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+
+    border-radius: 25px;
+
+    border: 5px solid white;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+
+    transition: all 0.4s ease;
+}
+
+/* Hover Effect */
+.gallery img:hover {
+    transform: scale(1.1) rotate(2deg);
+
+    box-shadow: 0 12px 30px rgba(255,0,100,0.4);
+}
+.photo {
+    text-align: center;
+}
+
+.photo p {
+    color: darkred;
+    font-size: 20px;
+    font-family: cursive;
+    margin-top: 10px;
+}
+.hearts {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.heart-fall {
+    position: absolute;
+    color: red;
+    font-size: 30px;
+    animation: fall linear forwards;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(-10%);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(100vh);
+        opacity: 0;
+    }
+}
